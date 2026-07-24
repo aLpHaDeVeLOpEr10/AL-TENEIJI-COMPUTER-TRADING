@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" fill="none" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172033"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1565D8"/>
+      <stop offset="1" stop-color="#00C8FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#00C8FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00C8FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="500" fill="url(#bg)"/>
+  <rect width="600" height="500" fill="url(#grid)"/>
+  <rect width="600" height="500" fill="url(#glow)"/>
+  <line x1="456" y1="133" x2="566" y2="142" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="456" y1="133" x2="354" y2="40" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="456" y1="133" x2="417" y2="107" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="220" y1="4" x2="354" y2="40" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="566" y1="142" x2="417" y2="107" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="354" y1="40" x2="417" y2="107" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="240" y1="454" x2="170" y2="348" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="240" y1="454" x2="303" y2="435" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="240" y1="454" x2="81" y2="482" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="530" y1="411" x2="500" y2="494" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="530" y1="411" x2="574" y2="317" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="5" y1="445" x2="81" y2="482" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="170" y1="348" x2="303" y2="435" stroke="url(#line)" stroke-width="1" opacity="0.5"/><line x1="170" y1="348" x2="81" y2="482" stroke="url(#line)" stroke-width="1" opacity="0.5"/><circle cx="456" cy="133" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="456" cy="133" r="11" fill="#00C8FF" opacity="0.12"/><circle cx="220" cy="4" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="220" cy="4" r="11" fill="#00C8FF" opacity="0.12"/><circle cx="566" cy="142" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="566" cy="142" r="11" fill="#00C8FF" opacity="0.12"/><circle cx="354" cy="40" r="6" fill="#00C8FF" opacity="0.75"/><circle cx="354" cy="40" r="12" fill="#00C8FF" opacity="0.12"/><circle cx="417" cy="107" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="417" cy="107" r="11" fill="#00C8FF" opacity="0.12"/><circle cx="240" cy="454" r="4" fill="#00C8FF" opacity="0.75"/><circle cx="240" cy="454" r="10" fill="#00C8FF" opacity="0.12"/><circle cx="530" cy="411" r="3" fill="#00C8FF" opacity="0.75"/><circle cx="530" cy="411" r="9" fill="#00C8FF" opacity="0.12"/><circle cx="5" cy="445" r="3" fill="#00C8FF" opacity="0.75"/><circle cx="5" cy="445" r="9" fill="#00C8FF" opacity="0.12"/><circle cx="170" cy="348" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="170" cy="348" r="11" fill="#00C8FF" opacity="0.12"/><circle cx="303" cy="435" r="4" fill="#00C8FF" opacity="0.75"/><circle cx="303" cy="435" r="10" fill="#00C8FF" opacity="0.12"/><circle cx="79" cy="190" r="4" fill="#00C8FF" opacity="0.75"/><circle cx="79" cy="190" r="10" fill="#00C8FF" opacity="0.12"/><circle cx="500" cy="494" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="500" cy="494" r="11" fill="#00C8FF" opacity="0.12"/><circle cx="81" cy="482" r="2" fill="#00C8FF" opacity="0.75"/><circle cx="81" cy="482" r="8" fill="#00C8FF" opacity="0.12"/><circle cx="574" cy="317" r="5" fill="#00C8FF" opacity="0.75"/><circle cx="574" cy="317" r="11" fill="#00C8FF" opacity="0.12"/>
+  <text x="300" y="250" font-family="'Space Grotesk',Arial,sans-serif" font-size="38" font-weight="700" fill="rgba(255,255,255,0.9)" text-anchor="middle" dominant-baseline="middle" letter-spacing="1">Printers</text>
+</svg>
